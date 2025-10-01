@@ -1,5 +1,4 @@
-﻿using static EmployeeManagement.Employee;
-using EmployeeManagement;
+﻿using EmployeeManagement;
 public class Program
 {
     public static void Main(string[] args)
